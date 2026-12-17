@@ -73,25 +73,10 @@
             </select>
             <button class="text-button nearby-button" id="nearby-locations" type="button">Show nearby locations</button>
             <div class="location-list" id="location-list" role="listbox" aria-label="Campus locations"></div>
-            <section class="block-picker" aria-labelledby="block-picker-heading">
-              <h3 id="block-picker-heading">Academic blocks</h3>
-              <div class="block-list" id="block-list"></div>
-            </section>
             <p class="data-note"><span class="note-icon">i</span> Unverified locations are listed for reference only. We won’t route to them until their coordinates are confirmed.</p>
           </section>
 
-          <section class="classroom-search-section" aria-labelledby="classroom-search-heading">
-            <h2 id="classroom-search-heading">Find a classroom</h2>
-            <form id="classroom-search-form" class="classroom-search-form">
-              <input id="classroom-search-input" type="search" placeholder="Enter a classroom number" autocomplete="off" aria-label="Search classrooms" />
-              <button class="button button-primary" type="submit">Find Classroom</button>
-            </form>
-            <p class="classroom-search-status" id="classroom-search-status" role="status">No verified classroom data is configured yet.</p>
-            <div class="classroom-search-results" id="classroom-search-results"></div>
-          </section>
-
           <section class="saved-section" aria-label="Saved places">
-            <p class="app-notice" id="app-notice" role="status" aria-live="polite"></p>
             <div class="saved-heading"><h2>Favourites</h2><span id="favourite-count">0 saved</span></div>
             <div class="saved-list" id="favourites-list"><p class="saved-empty">Save places for quick access.</p></div>
             <div class="saved-heading recent-heading"><h2>Recently visited</h2><span id="recent-count">0 places</span></div>
@@ -242,87 +227,6 @@
       </form>
     </dialog>
 
-    <dialog class="info-dialog block-dialog" id="block-dialog" aria-labelledby="block-title">
-      <div class="block-dialog-content">
-        <div class="block-dialog-header">
-          <button class="button button-secondary" id="block-back" type="button">Back</button>
-          <button class="button button-secondary" id="block-home" type="button">Home</button>
-          <button class="dialog-close" id="block-close" type="button" aria-label="Close block details">×</button>
-        </div>
-        <p class="eyebrow">BLOCK DETAILS</p>
-        <div class="block-title-row">
-          <h2 id="block-title">Academic block</h2>
-          <button class="favorite-toggle block-favorite" id="block-favorite" type="button" aria-pressed="false" aria-label="Add block to favourites">☆</button>
-        </div>
-        <p class="block-description" id="block-description"></p>
-        <p class="block-status" id="block-status" role="status"></p>
-        <div class="floor-selector" id="floor-selector" role="group" aria-label="Available verified floors"></div>
-        <div class="blueprint-tools" aria-label="Blueprint controls">
-          <button class="button button-secondary" id="blueprint-zoom-in" type="button" disabled>Zoom in</button>
-          <button class="button button-secondary" id="blueprint-zoom-out" type="button" disabled>Zoom out</button>
-          <button class="button button-secondary" id="blueprint-reset" type="button" disabled>Reset view</button>
-        </div>
-        <div class="blueprint-viewport" id="blueprint-viewport">
-          <div class="blueprint-canvas" id="blueprint-canvas" hidden>
-            <img id="floor-blueprint" alt="" />
-            <div class="classroom-markers" id="classroom-markers"></div>
-          </div>
-          <p class="blueprint-empty" id="blueprint-empty">No verified floor blueprint is configured for this block.</p>
-        </div>
-        <div class="classroom-details" id="classroom-details" aria-live="polite">
-          <h3 id="classroom-detail-name">Select a classroom marker</h3>
-          <p id="classroom-detail-description">Classroom details appear here when verified floor data is available.</p>
-          <button class="text-button classroom-favorite" id="classroom-favorite" type="button" hidden>☆ Save classroom</button>
-        </div>
-        <section class="recent-classrooms" aria-labelledby="favorite-classrooms-heading">
-          <div class="saved-heading"><h3 id="favorite-classrooms-heading">Favourite classrooms</h3><span id="favorite-classroom-count">0</span></div>
-          <div class="saved-list" id="favorite-classrooms-list"><p class="saved-empty">Save a classroom for quick access.</p></div>
-        </section>
-        <section class="recent-classrooms" aria-labelledby="recent-classrooms-heading">
-          <div class="saved-heading"><h3 id="recent-classrooms-heading">Recently viewed classrooms</h3><span id="recent-classroom-count">0</span></div>
-          <div class="saved-list" id="recent-classrooms-list"><p class="saved-empty">No classrooms viewed yet.</p></div>
-        </section>
-      </div>
-    </dialog>
-
-    <dialog class="info-dialog admin-dialog" id="admin-dialog" aria-labelledby="admin-title">
-      <div class="admin-dialog-content">
-        <button class="dialog-close" id="admin-close" type="button" aria-label="Close admin settings">×</button>
-        <p class="eyebrow">LOCAL ADMIN TOOLS</p>
-        <h2 id="admin-title">Manage verified floor plans</h2>
-        <p class="admin-warning">This static app has no sign-in or shared database. Changes are saved only in this browser. Add only floor plans and classroom positions confirmed by an official campus source; export the data to back it up or share it.</p>
-        <form id="admin-floor-form" class="admin-floor-form">
-          <label for="admin-block-select">Academic block</label>
-          <select id="admin-block-select" required></select>
-          <label for="admin-floor-name">Floor name</label>
-          <input id="admin-floor-name" type="text" placeholder="Ground Floor" required maxlength="60" />
-          <label for="admin-blueprint-url">Blueprint image URL (HTTPS), or upload an image</label>
-          <input id="admin-blueprint-url" type="url" placeholder="https://…" />
-          <input id="admin-blueprint-file" type="file" accept="image/png,image/jpeg,image/webp,image/gif" aria-label="Upload a floor blueprint image" />
-          <label for="admin-source-url">Official source URL</label>
-          <input id="admin-source-url" type="url" placeholder="https://official-campus-source/…" required />
-          <label for="admin-classrooms-json">Classrooms JSON (marker positions are percentages from 0 to 100)</label>
-          <textarea id="admin-classrooms-json" rows="5" spellcheck="false">[]</textarea>
-          <p class="admin-example">Format: [{"name":"Room 101","x":34,"y":22,"description":"Optional room details"}]</p>
-          <label class="verification-confirm">
-            <input id="admin-confirm-source" type="checkbox" required />
-            <span>I checked this floor plan and room data against the source above.</span>
-          </label>
-          <button class="button button-primary" type="submit">Save verified floor</button>
-        </form>
-        <p class="admin-status" id="admin-status" role="status"></p>
-        <section class="admin-saved-floors" aria-labelledby="admin-saved-heading">
-          <h3 id="admin-saved-heading">Saved floor plans on this device</h3>
-          <div id="admin-floor-list"></div>
-        </section>
-        <div class="admin-data-actions">
-          <button class="button button-secondary" id="export-floor-data" type="button">Export JSON</button>
-          <button class="button button-secondary" id="import-floor-data-button" type="button">Import JSON</button>
-          <input id="import-floor-data" type="file" accept="application/json,.json" hidden />
-        </div>
-      </div>
-    </dialog>
-
     <dialog class="info-dialog" id="profile-dialog" aria-labelledby="profile-title">
       <form method="dialog">
         <button class="dialog-close" aria-label="Close">×</button>
@@ -334,7 +238,6 @@
         <div class="profile-actions">
           <button class="button button-secondary" id="profile-theme" type="button">Toggle light / dark mode</button>
           <button class="button button-secondary" id="profile-language" type="button">Switch English / Tamil</button>
-          <button class="button button-secondary" id="admin-button" type="button">Admin</button>
         </div>
         <h3>Emergency information</h3>
         <p>No emergency telephone number is published here because one could not be verified from an official source. For emergencies, contact local emergency services or campus security directly.</p>

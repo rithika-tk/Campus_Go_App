@@ -330,77 +330,7 @@ body.dark-mode .map-top-controls .map-location-tag, body.dark-mode .map-top-cont
   .bottom-nav-item svg { width: 16px; height: 16px; }
   .workspace { padding-bottom: 62px; }
 }
-
-.block-picker { margin-top: 12px; }
-.block-picker h3, .classroom-search-section h2, .recent-classrooms h3, .admin-saved-floors h3 { margin: 0; color: #34374d; font: 700 11px/1.35 "Manrope", sans-serif; }
-.block-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; margin-top: 7px; }
-.block-card { min-width: 0; padding: 7px 4px; border: 1px solid #e7eaf0; border-radius: 8px; color: #244b70; background: #f4f8fc; font-size: 9px; font-weight: 700; }
-.block-card:hover, .block-card:focus-visible { border-color: #7aa9cf; background: #eaf3fb; }
-.block-card small { display: block; margin-top: 3px; color: #818b99; font-size: 7px; font-weight: 500; }
-.classroom-search-section { margin-top: 13px; padding: 12px; border: 1px solid #ecebf5; border-radius: 12px; }
-.classroom-search-form { display: flex; gap: 6px; margin-top: 8px; }
-.classroom-search-form input, .admin-floor-form input:not([type="checkbox"]):not([type="file"]), .admin-floor-form select, .admin-floor-form textarea { width: 100%; min-width: 0; padding: 8px 9px; border: 1px solid #e2e5ec; border-radius: 8px; color: var(--ink); background: #fff; font-size: 10px; }
-.classroom-search-form .button { flex: 0 0 auto; padding: 0 9px; font-size: 9px; }
-.classroom-search-status, .admin-status { margin: 7px 0 0; color: #7d8491; font-size: 9px; line-height: 1.45; }
-.classroom-search-results { display: grid; gap: 5px; margin-top: 7px; }
-.classroom-result { padding: 7px 9px; text-align: left; border: 1px solid #e2e9f0; border-radius: 8px; color: #244b70; background: #f5f9fc; font-size: 9px; }
-.app-notice { min-height: 0; margin: 0; color: #227550; font-size: 9px; }
-.app-notice:empty { display: none; }
-.block-dialog { width: min(900px, calc(100% - 24px)); max-width: 900px; max-height: calc(100dvh - 24px); overflow: auto; padding: 22px; }
-.block-dialog-content, .admin-dialog-content { position: relative; }
-.block-dialog-header { display: flex; gap: 6px; margin-bottom: 12px; }
-.block-title-row { display: flex; align-items: center; gap: 9px; }
-.block-title-row h2 { margin: 0; }
-.block-favorite { width: 34px; height: 34px; font-size: 20px; }
-.block-description, .block-status { margin: 8px 0; color: #72798a; font-size: 11px; line-height: 1.5; }
-.block-status { color: #8a6926; }
-.floor-selector { display: flex; flex-wrap: wrap; gap: 7px; margin: 14px 0 9px; }
-.floor-option { padding: 7px 11px; border: 1px solid #dfe6ed; border-radius: 8px; color: #38536b; background: #f6f9fc; font-size: 10px; }
-.floor-option[aria-pressed="true"] { border-color: #3982b7; color: #fff; background: #2f6d9d; }
-.floor-empty { margin: 5px 0; color: #8a8490; font-size: 10px; }
-.blueprint-tools { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
-.blueprint-viewport { max-height: 48dvh; min-height: 120px; overflow: auto; padding: 10px; border: 1px solid #e3e7ed; border-radius: 10px; background: #f5f7f9; }
-.blueprint-canvas { position: relative; min-width: 280px; margin: 0 auto; }
-.blueprint-canvas img { display: block; width: 100%; height: auto; }
-.classroom-markers { position: absolute; inset: 0; }
-.classroom-marker { position: absolute; transform: translate(-50%, -50%); max-width: 130px; overflow: hidden; padding: 5px 7px; border: 2px solid #fff; border-radius: 7px; color: #fff; background: #14588b; box-shadow: 0 2px 8px #18334c77; text-overflow: ellipsis; white-space: nowrap; font-size: 9px; font-weight: 700; }
-.classroom-marker[aria-pressed="true"] { color: #172f42; background: #ffd35a; outline: 2px solid #fff; }
-.blueprint-empty { margin: 30px 8px; color: #747d89; text-align: center; font-size: 11px; }
-.classroom-details { margin-top: 12px; padding: 11px; border: 1px solid #e7eaf0; border-radius: 9px; background: #fbfcfd; }
-.classroom-details h3 { margin: 0 0 5px; color: #263d52; font: 700 12px "Manrope", sans-serif; }
-.classroom-details p { margin: 0; color: #747d89; font-size: 10px; line-height: 1.45; }
-.classroom-favorite { margin-top: 6px; }
-.recent-classrooms { margin-top: 13px; }
-.admin-dialog { width: min(650px, calc(100% - 24px)); max-height: calc(100dvh - 24px); overflow: auto; }
-.admin-warning { padding: 9px; border-radius: 8px; color: #765a21 !important; background: #fff8e9; font-size: 10px !important; }
-.admin-floor-form { display: grid; gap: 6px; }
-.admin-floor-form > label:not(.verification-confirm) { margin-top: 4px; color: #4a5260; font-size: 10px; font-weight: 700; }
-.admin-floor-form input[type="file"] { width: 100%; font-size: 10px; }
-.admin-floor-form textarea { resize: vertical; font-family: Consolas, monospace; }
-.admin-example { margin: 0; color: #7c8490; font-size: 9px; overflow-wrap: anywhere; }
-.verification-confirm { display: flex; align-items: flex-start; gap: 7px; margin: 5px 0; color: #52606d; font-size: 10px; }
-.verification-confirm input { margin-top: 1px; }
-.admin-floor-form > .button { justify-self: start; }
-.admin-floor-entry { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 0; border-bottom: 1px solid #eceef2; font-size: 10px; }
-.admin-floor-entry span { overflow-wrap: anywhere; }
-.admin-floor-entry button { padding: 5px 8px; border: 1px solid #ead3d3; border-radius: 7px; color: #8b3c3c; background: #fff6f6; font-size: 9px; }
-.admin-data-actions { display: flex; gap: 7px; margin-top: 12px; }
-
-body.dark-mode .block-picker h3, body.dark-mode .classroom-search-section h2, body.dark-mode .recent-classrooms h3, body.dark-mode .admin-saved-floors h3, body.dark-mode .classroom-details h3 { color: #e6e8f2; }
-body.dark-mode .block-card, body.dark-mode .classroom-result, body.dark-mode .floor-option, body.dark-mode .classroom-details, body.dark-mode .admin-floor-form input:not([type="checkbox"]):not([type="file"]), body.dark-mode .admin-floor-form select, body.dark-mode .admin-floor-form textarea { color: #e6e8f2; background: #292e43; border-color: #41465c; }
-body.dark-mode .block-card small, body.dark-mode .classroom-search-status, body.dark-mode .block-description, body.dark-mode .classroom-details p, body.dark-mode .floor-empty, body.dark-mode .blueprint-empty { color: #a8adbf; }
-body.dark-mode .blueprint-viewport { background: #1d2232; border-color: #41465c; }
-body.dark-mode .admin-warning { color: #f1d89c !important; background: #3a3428; }
-body.dark-mode .verification-confirm, body.dark-mode .admin-floor-form > label:not(.verification-confirm) { color: #c4c9d6; }
-
-@media (max-width: 680px) {
-  .block-dialog { padding: 17px; }
-  .classroom-search-form { flex-wrap: wrap; }
-  .classroom-search-form input { flex: 1 1 140px; }
-  .blueprint-viewport { max-height: 42dvh; padding: 6px; }
-  .admin-data-actions { flex-wrap: wrap; }
-}
-    </style>
+</style>
   </head>
   <body>
     <div class="app-shell">
@@ -456,25 +386,10 @@ body.dark-mode .verification-confirm, body.dark-mode .admin-floor-form > label:n
             </select>
             <button class="text-button nearby-button" id="nearby-locations" type="button">Show nearby locations</button>
             <div class="location-list" id="location-list" role="listbox" aria-label="Campus locations"></div>
-            <section class="block-picker" aria-labelledby="block-picker-heading">
-              <h3 id="block-picker-heading">Academic blocks</h3>
-              <div class="block-list" id="block-list"></div>
-            </section>
             <p class="data-note"><span class="note-icon">i</span> Unverified locations are listed for reference only. We won’t route to them until their coordinates are confirmed.</p>
           </section>
 
-          <section class="classroom-search-section" aria-labelledby="classroom-search-heading">
-            <h2 id="classroom-search-heading">Find a classroom</h2>
-            <form id="classroom-search-form" class="classroom-search-form">
-              <input id="classroom-search-input" type="search" placeholder="Enter a classroom number" autocomplete="off" aria-label="Search classrooms" />
-              <button class="button button-primary" type="submit">Find Classroom</button>
-            </form>
-            <p class="classroom-search-status" id="classroom-search-status" role="status">No verified classroom data is configured yet.</p>
-            <div class="classroom-search-results" id="classroom-search-results"></div>
-          </section>
-
           <section class="saved-section" aria-label="Saved places">
-            <p class="app-notice" id="app-notice" role="status" aria-live="polite"></p>
             <div class="saved-heading"><h2>Favourites</h2><span id="favourite-count">0 saved</span></div>
             <div class="saved-list" id="favourites-list"><p class="saved-empty">Save places for quick access.</p></div>
             <div class="saved-heading recent-heading"><h2>Recently visited</h2><span id="recent-count">0 places</span></div>
@@ -625,87 +540,6 @@ body.dark-mode .verification-confirm, body.dark-mode .admin-floor-form > label:n
       </form>
     </dialog>
 
-    <dialog class="info-dialog block-dialog" id="block-dialog" aria-labelledby="block-title">
-      <div class="block-dialog-content">
-        <div class="block-dialog-header">
-          <button class="button button-secondary" id="block-back" type="button">Back</button>
-          <button class="button button-secondary" id="block-home" type="button">Home</button>
-          <button class="dialog-close" id="block-close" type="button" aria-label="Close block details">×</button>
-        </div>
-        <p class="eyebrow">BLOCK DETAILS</p>
-        <div class="block-title-row">
-          <h2 id="block-title">Academic block</h2>
-          <button class="favorite-toggle block-favorite" id="block-favorite" type="button" aria-pressed="false" aria-label="Add block to favourites">☆</button>
-        </div>
-        <p class="block-description" id="block-description"></p>
-        <p class="block-status" id="block-status" role="status"></p>
-        <div class="floor-selector" id="floor-selector" role="group" aria-label="Available verified floors"></div>
-        <div class="blueprint-tools" aria-label="Blueprint controls">
-          <button class="button button-secondary" id="blueprint-zoom-in" type="button" disabled>Zoom in</button>
-          <button class="button button-secondary" id="blueprint-zoom-out" type="button" disabled>Zoom out</button>
-          <button class="button button-secondary" id="blueprint-reset" type="button" disabled>Reset view</button>
-        </div>
-        <div class="blueprint-viewport" id="blueprint-viewport">
-          <div class="blueprint-canvas" id="blueprint-canvas" hidden>
-            <img id="floor-blueprint" alt="" />
-            <div class="classroom-markers" id="classroom-markers"></div>
-          </div>
-          <p class="blueprint-empty" id="blueprint-empty">No verified floor blueprint is configured for this block.</p>
-        </div>
-        <div class="classroom-details" id="classroom-details" aria-live="polite">
-          <h3 id="classroom-detail-name">Select a classroom marker</h3>
-          <p id="classroom-detail-description">Classroom details appear here when verified floor data is available.</p>
-          <button class="text-button classroom-favorite" id="classroom-favorite" type="button" hidden>☆ Save classroom</button>
-        </div>
-        <section class="recent-classrooms" aria-labelledby="favorite-classrooms-heading">
-          <div class="saved-heading"><h3 id="favorite-classrooms-heading">Favourite classrooms</h3><span id="favorite-classroom-count">0</span></div>
-          <div class="saved-list" id="favorite-classrooms-list"><p class="saved-empty">Save a classroom for quick access.</p></div>
-        </section>
-        <section class="recent-classrooms" aria-labelledby="recent-classrooms-heading">
-          <div class="saved-heading"><h3 id="recent-classrooms-heading">Recently viewed classrooms</h3><span id="recent-classroom-count">0</span></div>
-          <div class="saved-list" id="recent-classrooms-list"><p class="saved-empty">No classrooms viewed yet.</p></div>
-        </section>
-      </div>
-    </dialog>
-
-    <dialog class="info-dialog admin-dialog" id="admin-dialog" aria-labelledby="admin-title">
-      <div class="admin-dialog-content">
-        <button class="dialog-close" id="admin-close" type="button" aria-label="Close admin settings">×</button>
-        <p class="eyebrow">LOCAL ADMIN TOOLS</p>
-        <h2 id="admin-title">Manage verified floor plans</h2>
-        <p class="admin-warning">This static app has no sign-in or shared database. Changes are saved only in this browser. Add only floor plans and classroom positions confirmed by an official campus source; export the data to back it up or share it.</p>
-        <form id="admin-floor-form" class="admin-floor-form">
-          <label for="admin-block-select">Academic block</label>
-          <select id="admin-block-select" required></select>
-          <label for="admin-floor-name">Floor name</label>
-          <input id="admin-floor-name" type="text" placeholder="Ground Floor" required maxlength="60" />
-          <label for="admin-blueprint-url">Blueprint image URL (HTTPS), or upload an image</label>
-          <input id="admin-blueprint-url" type="url" placeholder="https://…" />
-          <input id="admin-blueprint-file" type="file" accept="image/png,image/jpeg,image/webp,image/gif" aria-label="Upload a floor blueprint image" />
-          <label for="admin-source-url">Official source URL</label>
-          <input id="admin-source-url" type="url" placeholder="https://official-campus-source/…" required />
-          <label for="admin-classrooms-json">Classrooms JSON (marker positions are percentages from 0 to 100)</label>
-          <textarea id="admin-classrooms-json" rows="5" spellcheck="false">[]</textarea>
-          <p class="admin-example">Format: [{"name":"Room 101","x":34,"y":22,"description":"Optional room details"}]</p>
-          <label class="verification-confirm">
-            <input id="admin-confirm-source" type="checkbox" required />
-            <span>I checked this floor plan and room data against the source above.</span>
-          </label>
-          <button class="button button-primary" type="submit">Save verified floor</button>
-        </form>
-        <p class="admin-status" id="admin-status" role="status"></p>
-        <section class="admin-saved-floors" aria-labelledby="admin-saved-heading">
-          <h3 id="admin-saved-heading">Saved floor plans on this device</h3>
-          <div id="admin-floor-list"></div>
-        </section>
-        <div class="admin-data-actions">
-          <button class="button button-secondary" id="export-floor-data" type="button">Export JSON</button>
-          <button class="button button-secondary" id="import-floor-data-button" type="button">Import JSON</button>
-          <input id="import-floor-data" type="file" accept="application/json,.json" hidden />
-        </div>
-      </div>
-    </dialog>
-
     <dialog class="info-dialog" id="profile-dialog" aria-labelledby="profile-title">
       <form method="dialog">
         <button class="dialog-close" aria-label="Close">×</button>
@@ -717,7 +551,6 @@ body.dark-mode .verification-confirm, body.dark-mode .admin-floor-form > label:n
         <div class="profile-actions">
           <button class="button button-secondary" id="profile-theme" type="button">Toggle light / dark mode</button>
           <button class="button button-secondary" id="profile-language" type="button">Switch English / Tamil</button>
-          <button class="button button-secondary" id="admin-button" type="button">Admin</button>
         </div>
         <h3>Emergency information</h3>
         <p>No emergency telephone number is published here because one could not be verified from an official source. For emergencies, contact local emergency services or campus security directly.</p>
@@ -776,9 +609,8 @@ body.dark-mode .verification-confirm, body.dark-mode .admin-floor-form > label:n
     "https://psgitech.ac.in/contact",
     "https://sdc.psgitech.ac.in/IAC/visit.php"
   ]
-}
-;</script>
-    <script>
+};</script>
+<script>
 "use strict";
 
 const ROUTING_ENDPOINT = "https://valhalla1.openstreetmap.de/route";
@@ -820,42 +652,7 @@ const elements = {
   assistantResponse: document.getElementById("assistant-response"),
   assistantMic: document.getElementById("assistant-mic"),
   assistantNavigate: document.getElementById("assistant-navigate"),
-  profileDialog: document.getElementById("profile-dialog"),
-  blockDialog: document.getElementById("block-dialog"),
-  blockList: document.getElementById("block-list"),
-  blockTitle: document.getElementById("block-title"),
-  blockDescription: document.getElementById("block-description"),
-  blockStatus: document.getElementById("block-status"),
-  blockFavorite: document.getElementById("block-favorite"),
-  floorSelector: document.getElementById("floor-selector"),
-  blueprintCanvas: document.getElementById("blueprint-canvas"),
-  floorBlueprint: document.getElementById("floor-blueprint"),
-  classroomMarkers: document.getElementById("classroom-markers"),
-  blueprintEmpty: document.getElementById("blueprint-empty"),
-  classroomDetailName: document.getElementById("classroom-detail-name"),
-  classroomDetailDescription: document.getElementById("classroom-detail-description"),
-  classroomFavorite: document.getElementById("classroom-favorite"),
-  favoriteClassroomsList: document.getElementById("favorite-classrooms-list"),
-  favoriteClassroomCount: document.getElementById("favorite-classroom-count"),
-  recentClassroomsList: document.getElementById("recent-classrooms-list"),
-  recentClassroomCount: document.getElementById("recent-classroom-count"),
-  classroomSearchForm: document.getElementById("classroom-search-form"),
-  classroomSearchInput: document.getElementById("classroom-search-input"),
-  classroomSearchStatus: document.getElementById("classroom-search-status"),
-  classroomSearchResults: document.getElementById("classroom-search-results"),
-  adminDialog: document.getElementById("admin-dialog"),
-  adminBlockSelect: document.getElementById("admin-block-select"),
-  adminFloorForm: document.getElementById("admin-floor-form"),
-  adminFloorName: document.getElementById("admin-floor-name"),
-  adminBlueprintUrl: document.getElementById("admin-blueprint-url"),
-  adminBlueprintFile: document.getElementById("admin-blueprint-file"),
-  adminSourceUrl: document.getElementById("admin-source-url"),
-  adminClassroomsJson: document.getElementById("admin-classrooms-json"),
-  adminConfirmSource: document.getElementById("admin-confirm-source"),
-  adminStatus: document.getElementById("admin-status"),
-  adminFloorList: document.getElementById("admin-floor-list"),
-  importFloorData: document.getElementById("import-floor-data"),
-  appNotice: document.getElementById("app-notice")
+  profileDialog: document.getElementById("profile-dialog")
 };
 
 const state = {
@@ -878,16 +675,8 @@ const state = {
   assistantRecognition: null,
   navigating: false,
   assistantCandidate: null,
-  floorplans: {},
-  selectedBlockId: null,
-  selectedFloorId: null,
-  selectedRoom: null,
-  blueprintScale: 1,
-  blockReturnTab: null,
   favorites: readStoredArray("campus-go-favorites"),
   recent: readStoredArray("campus-go-recent"),
-  favoriteRooms: readStoredArray("campus-go-favorite-rooms"),
-  recentRooms: readStoredArray("campus-go-recent-rooms"),
   language: readStoredValue("campus-go-language", "en") === "ta" ? "ta" : "en",
   category: "",
   currentTab: "home",
@@ -1028,14 +817,6 @@ function toggleFavourite(location) {
   persistList("campus-go-favorites", state.favorites);
   renderSavedPlaces();
   renderLocations(elements.search.value);
-  const saved = state.favorites.includes(location.id);
-  setAppNotice(`${location.name} ${saved ? "added to" : "removed from"} favourites.`);
-  if (state.selectedBlockId === location.id) {
-    elements.blockFavorite.textContent = saved ? "★" : "☆";
-    elements.blockFavorite.setAttribute("aria-pressed", String(saved));
-    elements.blockFavorite.setAttribute("aria-label", saved ? `Remove ${location.name} from favourites` : `Add ${location.name} to favourites`);
-    elements.blockStatus.textContent = `${location.name} ${saved ? "saved to" : "removed from"} favourites.`;
-  }
 }
 
 function populateCategories() {
@@ -1121,498 +902,6 @@ function renderLocations(query = "") {
   });
 }
 
-function getAcademicBlocks() {
-  return state.locations.filter((location) => location.category === "Academic block");
-}
-
-function isHttpsUrl(value) {
-  try {
-    return new URL(value).protocol === "https:";
-  } catch {
-    return false;
-  }
-}
-
-function normalizeFloorplans(value) {
-  if (!value || typeof value !== "object" || Array.isArray(value)) {
-    throw new Error("Floor-plan data must be a JSON object keyed by academic block id.");
-  }
-  const knownBlocks = new Set(getAcademicBlocks().map((block) => block.id));
-  const normalized = {};
-  Object.entries(value).forEach(([blockId, floors]) => {
-    if (!knownBlocks.has(blockId)) throw new Error(`Unknown academic block: ${blockId}.`);
-    if (!Array.isArray(floors)) throw new Error(`Floors for ${blockId} must be an array.`);
-    const floorIds = new Set();
-    normalized[blockId] = floors.map((floor) => {
-      if (!floor || typeof floor !== "object" || Array.isArray(floor)) {
-        throw new Error(`A floor entry for ${blockId} is invalid.`);
-      }
-      const name = typeof floor.name === "string" ? floor.name.trim() : "";
-      const id = typeof floor.id === "string" ? floor.id.trim() : "";
-      const isUploadedImage = typeof floor.blueprint === "string" &&
-        /^data:image\/(?:png|jpeg|webp|gif);base64,/i.test(floor.blueprint);
-      if (!name || !id || floorIds.has(id)) throw new Error(`Floor names and ids must be present and unique for ${blockId}.`);
-      if (!isHttpsUrl(floor.source)) throw new Error(`${name} needs an official HTTPS source URL.`);
-      if (!isUploadedImage && !isHttpsUrl(floor.blueprint)) {
-        throw new Error(`${name} needs an HTTPS blueprint URL or an uploaded image.`);
-      }
-      if (floor.verified !== true) throw new Error(`${name} must be checked against its source before import.`);
-      if (!Array.isArray(floor.rooms)) throw new Error(`Classrooms for ${name} must be an array.`);
-      const roomNames = new Set();
-      const rooms = floor.rooms.map((room) => {
-        if (!room || typeof room.name !== "string" || !room.name.trim() ||
-            !Number.isFinite(room.x) || !Number.isFinite(room.y) ||
-            room.x < 0 || room.x > 100 || room.y < 0 || room.y > 100) {
-          throw new Error(`Each classroom on ${name} needs a name and x/y marker positions from 0 to 100.`);
-        }
-        const roomName = room.name.trim();
-        if (roomNames.has(roomName.toLocaleLowerCase())) {
-          throw new Error(`Classroom ${roomName} is duplicated on ${name}.`);
-        }
-        roomNames.add(roomName.toLocaleLowerCase());
-        return {
-          name: roomName,
-          x: room.x,
-          y: room.y,
-          description: typeof room.description === "string" ? room.description.trim() : ""
-        };
-      });
-      floorIds.add(id);
-      return { id, name, blueprint: floor.blueprint, source: floor.source, verified: true, rooms };
-    });
-  });
-  return normalized;
-}
-
-function loadFloorplans() {
-  try {
-    const stored = localStorage.getItem("campus-go-floorplans");
-    state.floorplans = stored ? normalizeFloorplans(JSON.parse(stored)) : {};
-  } catch (error) {
-    state.floorplans = {};
-    console.warn("Saved floor-plan data is unavailable or invalid.", error);
-    elements.adminStatus.textContent = `Saved floor-plan data could not be loaded: ${error.message}`;
-  }
-}
-
-function saveFloorplans(value) {
-  const normalized = normalizeFloorplans(value);
-  localStorage.setItem("campus-go-floorplans", JSON.stringify(normalized));
-  state.floorplans = normalized;
-}
-
-function setAppNotice(message) {
-  elements.appNotice.textContent = message;
-}
-
-function getVerifiedFloors(blockId) {
-  return (state.floorplans[blockId] || []).filter((floor) => floor.verified === true);
-}
-
-function renderBlockCards() {
-  elements.blockList.replaceChildren();
-  getAcademicBlocks().forEach((block) => {
-    const button = document.createElement("button");
-    button.className = "block-card";
-    button.type = "button";
-    button.setAttribute("aria-label", `Open ${block.name} details`);
-    const name = document.createElement("span");
-    name.textContent = block.name;
-    const floors = getVerifiedFloors(block.id);
-    const count = document.createElement("small");
-    count.textContent = floors.length ? `${floors.length} verified floor${floors.length === 1 ? "" : "s"}` : "Floor plans unavailable";
-    button.append(name, count);
-    button.addEventListener("click", () => selectLocation(block));
-    elements.blockList.append(button);
-  });
-}
-
-function setBlueprintControlsDisabled(disabled) {
-  ["blueprint-zoom-in", "blueprint-zoom-out", "blueprint-reset"].forEach((id) => {
-    document.getElementById(id).disabled = disabled;
-  });
-}
-
-function updateBlueprintScale() {
-  elements.blueprintCanvas.style.width = `${state.blueprintScale * 100}%`;
-  document.getElementById("blueprint-zoom-out").disabled = !state.selectedFloorId || state.blueprintScale <= 0.6;
-  document.getElementById("blueprint-zoom-in").disabled = !state.selectedFloorId || state.blueprintScale >= 3;
-  document.getElementById("blueprint-reset").disabled = !state.selectedFloorId || state.blueprintScale === 1;
-}
-
-function getRoomKey(blockId, floorId, roomName) {
-  return [blockId, floorId, roomName].map(encodeURIComponent).join("|");
-}
-
-function getRoomRecord(key) {
-  for (const [blockId, floors] of Object.entries(state.floorplans)) {
-    const block = getAcademicBlocks().find((item) => item.id === blockId);
-    for (const floor of floors) {
-      for (const room of floor.rooms) {
-        if (getRoomKey(blockId, floor.id, room.name) === key) return { block, floor, room };
-      }
-    }
-  }
-  return null;
-}
-
-function renderRecentClassrooms() {
-  elements.recentClassroomsList.replaceChildren();
-  const records = state.recentRooms.map(getRoomRecord).filter(Boolean).slice(0, 8);
-  elements.recentClassroomCount.textContent = String(records.length);
-  if (!records.length) {
-    const empty = document.createElement("p");
-    empty.className = "saved-empty";
-    empty.textContent = "No classrooms viewed yet.";
-    elements.recentClassroomsList.append(empty);
-    return;
-  }
-  records.forEach(({ block, floor, room }) => {
-    const button = document.createElement("button");
-    button.className = "saved-place";
-    button.type = "button";
-    button.textContent = `${room.name} · ${block.name} · ${floor.name}`;
-    button.addEventListener("click", () => {
-      openBlock(block, floor.id);
-      selectClassroom(block, floor, room);
-    });
-    elements.recentClassroomsList.append(button);
-  });
-}
-
-function renderFavoriteClassrooms() {
-  elements.favoriteClassroomsList.replaceChildren();
-  const records = state.favoriteRooms.map(getRoomRecord).filter(Boolean).slice(0, 12);
-  elements.favoriteClassroomCount.textContent = String(records.length);
-  if (!records.length) {
-    const empty = document.createElement("p");
-    empty.className = "saved-empty";
-    empty.textContent = "Save a classroom for quick access.";
-    elements.favoriteClassroomsList.append(empty);
-    return;
-  }
-  records.forEach(({ block, floor, room }) => {
-    const button = document.createElement("button");
-    button.className = "saved-place";
-    button.type = "button";
-    button.textContent = `${room.name} · ${block.name} · ${floor.name}`;
-    button.addEventListener("click", () => {
-      openBlock(block, floor.id);
-      selectClassroom(block, floor, room);
-    });
-    elements.favoriteClassroomsList.append(button);
-  });
-}
-
-function renderRoomMarkers() {
-  elements.classroomMarkers.replaceChildren();
-  const floor = getVerifiedFloors(state.selectedBlockId).find((item) => item.id === state.selectedFloorId);
-  if (!floor) return;
-  floor.rooms.forEach((room) => {
-    const marker = document.createElement("button");
-    marker.className = "classroom-marker";
-    marker.type = "button";
-    marker.textContent = room.name;
-    marker.title = room.description || room.name;
-    marker.setAttribute("aria-label", `Open classroom ${room.name}`);
-    marker.setAttribute("aria-pressed", String(state.selectedRoom?.name === room.name));
-    marker.style.left = `${room.x}%`;
-    marker.style.top = `${room.y}%`;
-    marker.addEventListener("click", () => {
-      const block = getAcademicBlocks().find((item) => item.id === state.selectedBlockId);
-      selectClassroom(block, floor, room);
-    });
-    elements.classroomMarkers.append(marker);
-  });
-}
-
-function selectClassroom(block, floor, room) {
-  if (!block || !floor || !room) return;
-  state.selectedRoom = { blockId: block.id, floorId: floor.id, name: room.name };
-  elements.classroomDetailName.textContent = room.name;
-  elements.classroomDetailDescription.textContent = room.description || `${room.name} · ${block.name} · ${floor.name}`;
-  elements.classroomFavorite.hidden = false;
-  const key = getRoomKey(block.id, floor.id, room.name);
-  const saved = state.favoriteRooms.includes(key);
-  elements.classroomFavorite.textContent = saved ? "★ Remove classroom favourite" : "☆ Save classroom";
-  elements.classroomFavorite.setAttribute("aria-pressed", String(saved));
-  state.recentRooms = [key, ...state.recentRooms.filter((item) => item !== key)].slice(0, 20);
-  persistList("campus-go-recent-rooms", state.recentRooms);
-  renderRecentClassrooms();
-  renderFavoriteClassrooms();
-  renderRoomMarkers();
-  setAppNotice(`${room.name} opened in ${block.name}, ${floor.name}.`);
-}
-
-function renderFloorPlan(floor) {
-  state.selectedFloorId = floor.id;
-  state.selectedRoom = null;
-  state.blueprintScale = 1;
-  elements.classroomDetailName.textContent = "Select a classroom marker";
-  elements.classroomDetailDescription.textContent = "Classroom details appear here when you select a verified marker.";
-  elements.classroomFavorite.hidden = true;
-  elements.blockStatus.textContent = `${floor.name} · Source provided by administrator; not independently validated.`;
-  elements.blueprintEmpty.hidden = false;
-  elements.blueprintEmpty.textContent = "Loading verified floor blueprint…";
-  elements.blueprintCanvas.hidden = true;
-  elements.floorBlueprint.alt = `${elements.blockTitle.textContent}, ${floor.name} verified floor plan`;
-  elements.floorBlueprint.onload = () => {
-    elements.blueprintCanvas.hidden = false;
-    elements.blueprintEmpty.hidden = true;
-    setBlueprintControlsDisabled(false);
-    updateBlueprintScale();
-  };
-  elements.floorBlueprint.onerror = () => {
-    elements.blueprintCanvas.hidden = true;
-    elements.blueprintEmpty.hidden = false;
-    elements.blueprintEmpty.textContent = "The blueprint image could not be loaded. Check its URL or re-upload the image in Admin.";
-    setBlueprintControlsDisabled(true);
-  };
-  elements.floorBlueprint.src = floor.blueprint;
-  renderRoomMarkers();
-  updateBlueprintScale();
-}
-
-function renderFloorSelector(preferredFloorId = "") {
-  elements.floorSelector.replaceChildren();
-  const floors = getVerifiedFloors(state.selectedBlockId);
-  if (!floors.length) {
-    state.selectedFloorId = null;
-    elements.blueprintCanvas.hidden = true;
-    elements.floorBlueprint.removeAttribute("src");
-    elements.classroomMarkers.replaceChildren();
-    elements.blueprintEmpty.hidden = false;
-    elements.blueprintEmpty.textContent = "No verified floor blueprint is configured for this block. An administrator can add one using the Admin tools.";
-    elements.blockStatus.textContent = "Indoor routes and classroom positions are unavailable until an official floor plan is added.";
-    elements.classroomDetailName.textContent = "No classroom selected";
-    elements.classroomDetailDescription.textContent = "Add verified classroom data in Admin to enable classroom search.";
-    elements.classroomFavorite.hidden = true;
-    setBlueprintControlsDisabled(true);
-    return;
-  }
-  floors.forEach((floor) => {
-    const button = document.createElement("button");
-    button.className = "floor-option";
-    button.type = "button";
-    button.textContent = floor.name;
-    button.setAttribute("aria-pressed", "false");
-    button.addEventListener("click", () => {
-      elements.floorSelector.querySelectorAll(".floor-option").forEach((option) => option.setAttribute("aria-pressed", "false"));
-      button.setAttribute("aria-pressed", "true");
-      renderFloorPlan(floor);
-    });
-    elements.floorSelector.append(button);
-  });
-  const selectedIndex = Math.max(0, floors.findIndex((floor) => floor.id === preferredFloorId));
-  elements.floorSelector.children[selectedIndex].setAttribute("aria-pressed", "true");
-  renderFloorPlan(floors[selectedIndex]);
-}
-
-function openBlock(block, floorId = "") {
-  if (!elements.blockDialog.open) state.blockReturnTab = state.currentTab;
-  state.selectedBlockId = block.id;
-  state.selectedRoom = null;
-  elements.blockTitle.textContent = block.name;
-  elements.blockDescription.textContent = block.description || "Academic block details.";
-  const saved = state.favorites.includes(block.id);
-  elements.blockFavorite.textContent = saved ? "★" : "☆";
-  elements.blockFavorite.setAttribute("aria-pressed", String(saved));
-  elements.blockFavorite.setAttribute("aria-label", saved ? `Remove ${block.name} from favourites` : `Add ${block.name} to favourites`);
-  renderFloorSelector(floorId);
-  if (!elements.blockDialog.open) elements.blockDialog.showModal();
-}
-
-function searchClassrooms(query) {
-  const search = query.trim().toLocaleLowerCase();
-  elements.classroomSearchResults.replaceChildren();
-  if (!search) {
-    elements.classroomSearchStatus.textContent = "Enter a classroom number to search.";
-    return;
-  }
-  const matches = [];
-  Object.entries(state.floorplans).forEach(([blockId, floors]) => {
-    const block = getAcademicBlocks().find((item) => item.id === blockId);
-    floors.filter((floor) => floor.verified).forEach((floor) => {
-      floor.rooms.filter((room) => room.name.toLocaleLowerCase().includes(search))
-        .forEach((room) => matches.push({ block, floor, room }));
-    });
-  });
-  if (!matches.length) {
-    elements.classroomSearchStatus.textContent = "No matching verified classroom is configured. Ask an administrator to add an official floor plan and room position.";
-    return;
-  }
-  elements.classroomSearchStatus.textContent = `${matches.length} classroom match${matches.length === 1 ? "" : "es"} found. Select one to open its floor plan.`;
-  matches.forEach(({ block, floor, room }) => {
-    const button = document.createElement("button");
-    button.className = "classroom-result";
-    button.type = "button";
-    button.textContent = `${room.name} · ${block.name} · ${floor.name}`;
-    button.addEventListener("click", () => {
-      openBlock(block, floor.id);
-      selectClassroom(block, floor, room);
-    });
-    elements.classroomSearchResults.append(button);
-  });
-}
-
-function renderAdminFloorList() {
-  elements.adminFloorList.replaceChildren();
-  const entries = [];
-  Object.entries(state.floorplans).forEach(([blockId, floors]) => {
-    const block = getAcademicBlocks().find((item) => item.id === blockId);
-    floors.forEach((floor) => entries.push({ block, floor }));
-  });
-  if (!entries.length) {
-    const empty = document.createElement("p");
-    empty.className = "saved-empty";
-    empty.textContent = "No floor plans saved on this device.";
-    elements.adminFloorList.append(empty);
-    return;
-  }
-  entries.forEach(({ block, floor }) => {
-    const row = document.createElement("div");
-    row.className = "admin-floor-entry";
-    const label = document.createElement("span");
-    label.textContent = `${block.name} · ${floor.name} · ${floor.rooms.length} classrooms`;
-    const remove = document.createElement("button");
-    remove.type = "button";
-    remove.textContent = "Remove";
-    remove.setAttribute("aria-label", `Remove ${floor.name} from ${block.name}`);
-    remove.addEventListener("click", () => {
-      const next = {
-        ...state.floorplans,
-        [block.id]: state.floorplans[block.id].filter((item) => item.id !== floor.id)
-      };
-      if (!next[block.id].length) delete next[block.id];
-      try {
-        saveFloorplans(next);
-        renderAdminFloorList();
-        renderBlockCards();
-        elements.adminStatus.textContent = `${floor.name} removed from this browser.`;
-        if (state.selectedBlockId === block.id) renderFloorSelector();
-      } catch (error) {
-        elements.adminStatus.textContent = `Could not remove floor plan: ${error.message}`;
-      }
-    });
-    row.append(label, remove);
-    elements.adminFloorList.append(row);
-  });
-}
-
-function initializeAdminBlockSelect() {
-  elements.adminBlockSelect.replaceChildren();
-  getAcademicBlocks().forEach((block) => {
-    const option = document.createElement("option");
-    option.value = block.id;
-    option.textContent = block.name;
-    elements.adminBlockSelect.append(option);
-  });
-  renderAdminFloorList();
-}
-
-function readImageAsDataUrl(file) {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.addEventListener("load", () => resolve(reader.result));
-    reader.addEventListener("error", () => reject(new Error("The blueprint image could not be read.")));
-    reader.readAsDataURL(file);
-  });
-}
-
-async function saveAdminFloor(event) {
-  event.preventDefault();
-  elements.adminStatus.textContent = "";
-  const blockId = elements.adminBlockSelect.value;
-  const name = elements.adminFloorName.value.trim();
-  const source = elements.adminSourceUrl.value.trim();
-  const file = elements.adminBlueprintFile.files[0];
-  let blueprint = elements.adminBlueprintUrl.value.trim();
-  if (!name) {
-    elements.adminStatus.textContent = "Enter a floor name.";
-    return;
-  }
-  if (!isHttpsUrl(source)) {
-    elements.adminStatus.textContent = "Enter the HTTPS URL of the official source for this floor plan.";
-    return;
-  }
-  if (!elements.adminConfirmSource.checked) {
-    elements.adminStatus.textContent = "Confirm that you checked the blueprint and classroom positions against the source.";
-    return;
-  }
-  if (file) {
-    if (!/^image\/(?:png|jpeg|webp|gif)$/i.test(file.type) || file.size > 2 * 1024 * 1024) {
-      elements.adminStatus.textContent = "Upload a PNG, JPEG, WebP or GIF blueprint no larger than 2 MB.";
-      return;
-    }
-    try { blueprint = await readImageAsDataUrl(file); }
-    catch (error) {
-      elements.adminStatus.textContent = error.message;
-      return;
-    }
-  }
-  if (!file && !isHttpsUrl(blueprint)) {
-    elements.adminStatus.textContent = "Provide a secure HTTPS blueprint image URL or upload an image.";
-    return;
-  }
-  let rooms;
-  try {
-    rooms = JSON.parse(elements.adminClassroomsJson.value);
-    if (!Array.isArray(rooms)) throw new Error("Classrooms data must be a JSON array.");
-  } catch (error) {
-    elements.adminStatus.textContent = `Classrooms JSON is invalid: ${error.message}`;
-    return;
-  }
-  const id = name.toLocaleLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  if (!id) {
-    elements.adminStatus.textContent = "Use an English floor label such as Ground Floor or Level 1.";
-    return;
-  }
-  const floor = { id, name, blueprint, source, verified: true, rooms };
-  const floors = (state.floorplans[blockId] || []).filter((item) => item.id !== id).concat(floor);
-  try {
-    saveFloorplans({ ...state.floorplans, [blockId]: floors });
-    renderAdminFloorList();
-    renderBlockCards();
-    elements.adminStatus.textContent = `${name} saved in this browser with ${floor.rooms.length} classroom markers.`;
-    elements.adminFloorForm.reset();
-    elements.adminClassroomsJson.value = "[]";
-    if (state.selectedBlockId === blockId) renderFloorSelector(id);
-  } catch (error) {
-    elements.adminStatus.textContent = `Could not save this floor: ${error.message}`;
-  }
-}
-
-function exportFloorplans() {
-  const blob = new Blob([JSON.stringify(state.floorplans, null, 2)], { type: "application/json" });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = "campus-go-floorplans.json";
-  document.body.append(link);
-  link.click();
-  link.remove();
-  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-  elements.adminStatus.textContent = "Floor-plan data exported.";
-}
-
-async function importFloorplans(event) {
-  const file = event.target.files[0];
-  if (!file) return;
-  try {
-    const imported = normalizeFloorplans(JSON.parse(await file.text()));
-    localStorage.setItem("campus-go-floorplans", JSON.stringify(imported));
-    state.floorplans = imported;
-    renderAdminFloorList();
-    renderBlockCards();
-    elements.adminStatus.textContent = "Verified floor-plan data imported into this browser.";
-    if (state.selectedBlockId) renderFloorSelector(state.selectedFloorId);
-  } catch (error) {
-    elements.adminStatus.textContent = `Could not import floor-plan data: ${error.message}`;
-  } finally {
-    elements.importFloorData.value = "";
-  }
-}
-
 function selectLocation(location) {
   state.routeRequestId += 1;
   window.clearTimeout(state.routeRefreshTimer);
@@ -1637,8 +926,6 @@ function selectLocation(location) {
   const name = document.createElement("span");
   name.textContent = location.name;
   elements.routeDestination.append(pin, name);
-
-  if (location.category === "Academic block") openBlock(location);
 
   if (!canRoute || !location.coordinates) {
     clearRouteLayers();
@@ -2273,11 +1560,6 @@ async function initialize() {
     }
     state.campus = data.campus;
     state.locations = data.locations;
-    loadFloorplans();
-    initializeAdminBlockSelect();
-    renderBlockCards();
-    renderFavoriteClassrooms();
-    renderRecentClassrooms();
     populateCategories();
     renderSavedPlaces();
     createMap();
@@ -2295,64 +1577,6 @@ async function initialize() {
       state.nearbyMode = false;
       renderLocations(elements.search.value);
     });
-    elements.classroomSearchForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      searchClassrooms(elements.classroomSearchInput.value);
-    });
-    document.getElementById("block-close").addEventListener("click", () => elements.blockDialog.close());
-    document.getElementById("block-back").addEventListener("click", () => {
-      elements.blockDialog.close();
-      activateTab(state.blockReturnTab || "home", false);
-    });
-    document.getElementById("block-home").addEventListener("click", () => {
-      elements.blockDialog.close();
-      activateTab("home");
-    });
-    elements.blockFavorite.addEventListener("click", () => {
-      const block = getAcademicBlocks().find((item) => item.id === state.selectedBlockId);
-      if (block) toggleFavourite(block);
-    });
-    elements.classroomFavorite.addEventListener("click", () => {
-      if (!state.selectedRoom) return;
-      const key = getRoomKey(state.selectedRoom.blockId, state.selectedRoom.floorId, state.selectedRoom.name);
-      const index = state.favoriteRooms.indexOf(key);
-      if (index >= 0) state.favoriteRooms.splice(index, 1);
-      else state.favoriteRooms.unshift(key);
-      state.favoriteRooms = state.favoriteRooms.slice(0, 40);
-      persistList("campus-go-favorite-rooms", state.favoriteRooms);
-      const saved = state.favoriteRooms.includes(key);
-      elements.classroomFavorite.textContent = saved ? "★ Remove classroom favourite" : "☆ Save classroom";
-      elements.classroomFavorite.setAttribute("aria-pressed", String(saved));
-      elements.blockStatus.textContent = `${state.selectedRoom.name} ${saved ? "added to" : "removed from"} classroom favourites.`;
-      setAppNotice(`${state.selectedRoom.name} ${saved ? "added to" : "removed from"} classroom favourites.`);
-      renderFavoriteClassrooms();
-      renderRoomMarkers();
-    });
-    document.getElementById("blueprint-zoom-in").addEventListener("click", () => {
-      if (!state.selectedFloorId) return;
-      state.blueprintScale = Math.min(3, Math.round((state.blueprintScale + 0.2) * 10) / 10);
-      updateBlueprintScale();
-    });
-    document.getElementById("blueprint-zoom-out").addEventListener("click", () => {
-      if (!state.selectedFloorId) return;
-      state.blueprintScale = Math.max(0.6, Math.round((state.blueprintScale - 0.2) * 10) / 10);
-      updateBlueprintScale();
-    });
-    document.getElementById("blueprint-reset").addEventListener("click", () => {
-      if (!state.selectedFloorId) return;
-      state.blueprintScale = 1;
-      updateBlueprintScale();
-    });
-    document.getElementById("admin-button").addEventListener("click", () => {
-      elements.profileDialog.close();
-      renderAdminFloorList();
-      elements.adminDialog.showModal();
-    });
-    document.getElementById("admin-close").addEventListener("click", () => elements.adminDialog.close());
-    elements.adminFloorForm.addEventListener("submit", saveAdminFloor);
-    document.getElementById("export-floor-data").addEventListener("click", exportFloorplans);
-    document.getElementById("import-floor-data-button").addEventListener("click", () => elements.importFloorData.click());
-    elements.importFloorData.addEventListener("change", importFloorplans);
     document.getElementById("nearby-locations").addEventListener("click", showNearbyLocations);
     elements.startTracking.addEventListener("click", startTracking);
     elements.stopTracking.addEventListener("click", stopTracking);
@@ -2413,6 +1637,6 @@ async function initialize() {
 }
 
 initialize();
-    </script>
+</script>
   </body>
 </html>
