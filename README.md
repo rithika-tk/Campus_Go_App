@@ -1,6 +1,6 @@
 # CAMPUS GO — PSG iTech Smart Campus Navigator
 
-A responsive, browser-based campus navigator using Leaflet/OpenStreetMap, the browser Geolocation API, Web Speech APIs, and mapped pedestrian routes from a public Valhalla service. It includes searchable campus-place listings, category filters, favourites, recent places, navigation controls, English/Tamil assistant input, language and theme preferences, and profile/about panels.
+A responsive, browser-based campus navigator using Leaflet/OpenStreetMap, the browser Geolocation API, Web Speech APIs, and mapped pedestrian routes from a public Valhalla service. It includes searchable campus-place listings, E1–E8 block details, verified floor-plan/classroom search tools, favourites and recents, navigation controls, English/Tamil assistant input, language and theme preferences, and profile/about panels.
 
 ## Single-file version
 
@@ -14,7 +14,7 @@ A responsive, browser-based campus navigator using Leaflet/OpenStreetMap, the br
    py -m http.server 8000
    ```
 
-2. Open the localhost URL in a modern browser. Do not use `file://`: the app fetches its JSON data and GPS requires a secure context (HTTPS or localhost).
+2. Open the localhost URL in a modern browser. Do not use `file://`: the app fetches its JSON data and GPS requires a secure context (HTTPS or localhost). The standalone `campus_go.html` bundle can be opened or hosted by itself.
 3. Allow location access and select **Start tracking** or **My location**. The app uses `navigator.geolocation.watchPosition()` and never simulates a live fix.
 
 An internet connection is needed for Leaflet, map tiles, fonts, and pedestrian routing. Browser support and permission are required for microphone recognition and speech synthesis.
@@ -45,5 +45,19 @@ Official references: [PSG iTech](https://psgitech.ac.in/), [Contact](https://psg
 - Select destinations from search or verified map markers. Indoor routes are not provided. Unverified locations cannot be routed, and no straight-line route is drawn as a substitute.
 - Assistant text input works as an alternative to Web Speech recognition. English and Tamil language selection is available; recognition and speech synthesis availability depends on the browser and its installed voices.
 - Theme, language, favourites, and recent places are stored locally in the current browser.
+- Each E1–E8 card opens its block details. Floor selectors appear only for administrator-configured floor plans; currently no verified floor blueprints or classroom coordinates have been supplied, so the app displays an explicit unavailable message instead of sample plans.
+- Classroom search, marker highlighting, zoom/reset, classroom favourites, and recently viewed classrooms work when verified floor data exists.
+- The **Admin** panel in Profile accepts a verified HTTPS source, an HTTPS blueprint image URL or an uploaded PNG/JPEG/WebP/GIF image (up to 2 MB), and classroom marker positions as percentages. It validates input and saves only to this browser’s local storage; there is no sign-in, shared database, or independent verification. Use **Export JSON** to back up/share data and **Import JSON** to load it on another browser.
+- Imported floor data must use the academic block ids (`e1` through `e8`), a unique floor `id` and `name`, an HTTPS `source`, `verified: true`, a blueprint URL or `data:image/...;base64,...` image, and a `rooms` array. Each room uses a name and numeric `x`/`y` percentage values from 0 to 100. Example room: `{"name":"Room 101","x":34,"y":22,"description":"Optional room details"}`.
 
 GPS coordinates are sent to the public Valhalla routing service only when requesting a route to a verified destination. OpenStreetMap tiles and the routing service can be unavailable or rate-limited; errors are shown rather than replaced with invented paths. This app is not an emergency or indoor navigation system.
+
+## Functional verification checklist
+
+- [x] Opened all eight E1–E8 cards; verified Back and Home close the details view and each block shows the no-blueprint explanation when no data exists.
+- [x] Confirmed classroom search gives a useful no-match message with no configured classroom data.
+- [x] Used a temporary browser-only floor-plan fixture to verify floor selection, markers, classroom detail/search, zoom/reset, classroom favourites, and recent classrooms; removed the fixture afterward.
+- [x] Added and removed a floor in Admin; confirmed malformed imported data produces an explicit error. Confirmed Export creates and clicks a connected JSON download link.
+- [x] Checked a 390px mobile viewport for horizontal overflow; exercised light/dark mode, English/Tamil switching, and typed assistant search.
+- [ ] Physical GPS permission/position changes and microphone speech recognition require a real browser/device permission and were not simulated. The app does not substitute fake GPS or speech data.
+- [ ] No official floor-plan files or verified building coordinates were provided, so real classroom routing and outdoor navigation to these destinations remain unavailable until verified data is entered.
